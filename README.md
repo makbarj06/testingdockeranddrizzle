@@ -20,6 +20,23 @@ You can start editing the page by modifying `app/page.tsx`. The page auto-update
 
 This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
 
+## Docker Setup
+
+This project includes Docker configuration for containerized deployment:
+
+1. Make sure Docker is installed and running on your system
+2. Build and start the containers:
+   ```bash
+   docker-compose up -d
+   ```
+3. Access the application at [http://localhost:3000](http://localhost:3000)
+
+The Docker setup includes:
+- Next.js application container
+- PostgreSQL database container
+
+Environment variables are configured in the `docker-compose.yml` file.
+
 ## Learn More
 
 To learn more about Next.js, take a look at the following resources:
